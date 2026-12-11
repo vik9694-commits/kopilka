@@ -598,10 +598,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer()});
 // системная кнопка «Назад» закрывает окно дня или меню
 window.__back=()=>{if(!$('sheet').hidden){closeSheet();return true}return closeDrawer()};
 // новый день, пока приложение было свёрнуто
-document.addEventListener('visibilitychange',()=>{if(!document.hidden){const d=new Date();if(d.toDateString()!==now.toDateString()){const was=Y===now.getFullYear()&&M===now.getMonth();now=d;if(was){Y=d.getFullYear();M=d.getMonth()}render()}}});
-// при открытии — сразу к сегодняшнему дню
-setTimeout(()=>{const r=document.querySelector('#tbl tr.today');if(r&&r.getBoundingClientRect().top>innerHeight*.8)r.scrollIntoView({block:'center'})},50);
-}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){const d=new Date();if(d.toDateString()!==now.toDateString()){const was=Y===now.getFullYear()&&M===now.getMonth();now=d;if(was){Y=d.getFullYear();M=d.getMonth()}render()}}});}
 </script>
 </body>
 </html>

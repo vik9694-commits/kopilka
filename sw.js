@@ -1,6 +1,6 @@
 // Хранит файлы приложения на телефоне, чтобы копилка открывалась без интернета.
 // При обновлении сайта поменяй номер версии — телефоны подтянут новые файлы.
-const VERSION = 'kopilka-v2';
+const VERSION = 'kopilka-v3';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'jost-cyrillic.woff2', 'jost-latin.woff2',
   'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
